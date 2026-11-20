@@ -1,0 +1,76 @@
+<Application xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:local="using:Mahjong.App"
+             x:Class="Mahjong.App.App"
+             RequestedThemeVariant="Light">
+    <Application.Styles>
+        <FluentTheme />
+        <Style Selector=":is(TemplatedControl)">
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Regular}" />
+        </Style>
+        <Style Selector="UserControl">
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Regular}" />
+        </Style>
+        <Style Selector="TextBlock">
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Regular}" />
+        </Style>
+        <Style Selector="ContentPresenter">
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Regular}" />
+        </Style>
+        <Style Selector="Button">
+            <Setter Property="Cursor" Value="Hand" />
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="Padding" Value="14,10" />
+            <Setter Property="FontSize" Value="13" />
+            <Setter Property="HorizontalContentAlignment" Value="Center" />
+            <Setter Property="Background" Value="#EBEDE7" />
+            <Setter Property="Foreground" Value="#233F35" />
+        </Style>
+        <Style Selector="Button.primary">
+            <Setter Property="Background" Value="#265C49" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+        <Style Selector="Button.primary:pointerover /template/ ContentPresenter">
+            <Setter Property="Background" Value="#34765D" />
+            <Setter Property="Foreground" Value="#FFFFFF" />
+        </Style>
+        <Style Selector="Button.action">
+            <Setter Property="Background" Value="#E1B76A" />
+            <Setter Property="Foreground" Value="#203D32" />
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Emphasis}" />
+            <Setter Property="FontWeight" Value="Normal" />
+        </Style>
+        <Style Selector="Grid.mobile-table Button">
+            <Setter Property="CornerRadius" Value="8" />
+            <Setter Property="BorderThickness" Value="1" />
+            <Setter Property="BorderBrush" Value="#838F70" />
+        </Style>
+        <Style Selector="Grid.mobile-table Button.primary">
+            <Setter Property="Background" Value="#D8E9D3" />
+            <Setter Property="Foreground" Value="#234C3D" />
+        </Style>
+        <Style Selector="Grid.mobile-table Button.action">
+            <Setter Property="Background" Value="#F1CB81" />
+            <Setter Property="Foreground" Value="#2F3928" />
+        </Style>
+        <Style Selector="Grid.mobile-table Button.win">
+            <Setter Property="Background" Value="#BB6351" />
+            <Setter Property="Foreground" Value="#FFF4DF" />
+        </Style>
+        <Style Selector="TextBlock.caption">
+            <Setter Property="FontSize" Value="11" />
+            <Setter Property="Foreground" Value="#839187" />
+            <Setter Property="LetterSpacing" Value="2" />
+        </Style>
+        <Style Selector="TextBlock.emphasis">
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Emphasis}" />
+            <Setter Property="FontWeight" Value="Normal" />
+        </Style>
+        <Style Selector="TextBlock.section">
+            <Setter Property="FontSize" Value="15" />
+            <Setter Property="FontFamily" Value="{x:Static local:GameFonts.Emphasis}" />
+            <Setter Property="FontWeight" Value="Normal" />
+            <Setter Property="Foreground" Value="#233F35" />
+        </Style>
+    </Application.Styles>
+</Application>

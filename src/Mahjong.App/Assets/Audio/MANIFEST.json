@@ -1,0 +1,642 @@
+{
+    "click": {
+        "durationSeconds": 0.075,
+        "peak": 0.05
+    },
+    "draw": {
+        "durationSeconds": 0.1,
+        "peak": 0.131
+    },
+    "discard": {
+        "durationSeconds": 0.15,
+        "peak": 0.304
+    },
+    "shuffle": {
+        "durationSeconds": 0.54,
+        "peak": 0.367
+    },
+    "peng": {
+        "durationSeconds": 0.459,
+        "peak": 0.6
+    },
+    "kong": {
+        "durationSeconds": 0.438,
+        "peak": 0.6
+    },
+    "hu": {
+        "durationSeconds": 0.63,
+        "peak": 0.6
+    },
+    "selfdraw": {
+        "durationSeconds": 0.635,
+        "peak": 0.6
+    },
+    "drawround": {
+        "durationSeconds": 0.701,
+        "peak": 0.6
+    },
+    "tile-m1": {
+        "durationSeconds": 0.611,
+        "peak": 0.6
+    },
+    "tile-m2": {
+        "durationSeconds": 0.639,
+        "peak": 0.6
+    },
+    "tile-m3": {
+        "durationSeconds": 0.675,
+        "peak": 0.6
+    },
+    "tile-m4": {
+        "durationSeconds": 0.694,
+        "peak": 0.6
+    },
+    "tile-m5": {
+        "durationSeconds": 0.58,
+        "peak": 0.6
+    },
+    "tile-m6": {
+        "durationSeconds": 0.635,
+        "peak": 0.6
+    },
+    "tile-m7": {
+        "durationSeconds": 0.665,
+        "peak": 0.6
+    },
+    "tile-m8": {
+        "durationSeconds": 0.605,
+        "peak": 0.6
+    },
+    "tile-m9": {
+        "durationSeconds": 0.626,
+        "peak": 0.6
+    },
+    "tile-p1": {
+        "durationSeconds": 0.669,
+        "peak": 0.6
+    },
+    "tile-p2": {
+        "durationSeconds": 0.675,
+        "peak": 0.6
+    },
+    "tile-p3": {
+        "durationSeconds": 0.746,
+        "peak": 0.6
+    },
+    "tile-p4": {
+        "durationSeconds": 0.715,
+        "peak": 0.6
+    },
+    "tile-p5": {
+        "durationSeconds": 0.67,
+        "peak": 0.6
+    },
+    "tile-p6": {
+        "durationSeconds": 0.679,
+        "peak": 0.6
+    },
+    "tile-p7": {
+        "durationSeconds": 0.689,
+        "peak": 0.6
+    },
+    "tile-p8": {
+        "durationSeconds": 0.685,
+        "peak": 0.6
+    },
+    "tile-p9": {
+        "durationSeconds": 0.709,
+        "peak": 0.6
+    },
+    "tile-s1": {
+        "durationSeconds": 0.674,
+        "peak": 0.6
+    },
+    "tile-s2": {
+        "durationSeconds": 0.671,
+        "peak": 0.6
+    },
+    "tile-s3": {
+        "durationSeconds": 0.749,
+        "peak": 0.6
+    },
+    "tile-s4": {
+        "durationSeconds": 0.748,
+        "peak": 0.6
+    },
+    "tile-s5": {
+        "durationSeconds": 0.645,
+        "peak": 0.6
+    },
+    "tile-s6": {
+        "durationSeconds": 0.697,
+        "peak": 0.6
+    },
+    "tile-s7": {
+        "durationSeconds": 0.701,
+        "peak": 0.6
+    },
+    "tile-s8": {
+        "durationSeconds": 0.672,
+        "peak": 0.6
+    },
+    "tile-s9": {
+        "durationSeconds": 0.672,
+        "peak": 0.6
+    },
+    "tile-z1": {
+        "durationSeconds": 0.611,
+        "peak": 0.6
+    },
+    "tile-z2": {
+        "durationSeconds": 0.642,
+        "peak": 0.6
+    },
+    "tile-z3": {
+        "durationSeconds": 0.707,
+        "peak": 0.6
+    },
+    "tile-z4": {
+        "durationSeconds": 0.659,
+        "peak": 0.6
+    },
+    "tile-z5": {
+        "durationSeconds": 0.619,
+        "peak": 0.6
+    },
+    "tile-z6": {
+        "durationSeconds": 0.661,
+        "peak": 0.6
+    },
+    "tile-z7": {
+        "durationSeconds": 0.657,
+        "peak": 0.6
+    },
+    "voices/lively/peng": {
+        "durationSeconds": 0.345,
+        "peak": 0.6
+    },
+    "voices/lively/kong": {
+        "durationSeconds": 0.295,
+        "peak": 0.6
+    },
+    "voices/lively/hu": {
+        "durationSeconds": 0.564,
+        "peak": 0.6
+    },
+    "voices/lively/selfdraw": {
+        "durationSeconds": 0.474,
+        "peak": 0.6
+    },
+    "voices/lively/drawround": {
+        "durationSeconds": 0.585,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m1": {
+        "durationSeconds": 0.478,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m2": {
+        "durationSeconds": 0.486,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m3": {
+        "durationSeconds": 0.577,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m4": {
+        "durationSeconds": 0.572,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m5": {
+        "durationSeconds": 0.467,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m6": {
+        "durationSeconds": 0.526,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m7": {
+        "durationSeconds": 0.549,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m8": {
+        "durationSeconds": 0.489,
+        "peak": 0.6
+    },
+    "voices/lively/tile-m9": {
+        "durationSeconds": 0.505,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p1": {
+        "durationSeconds": 0.576,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p2": {
+        "durationSeconds": 0.557,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p3": {
+        "durationSeconds": 0.604,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p4": {
+        "durationSeconds": 0.619,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p5": {
+        "durationSeconds": 0.526,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p6": {
+        "durationSeconds": 0.51,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p7": {
+        "durationSeconds": 0.595,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p8": {
+        "durationSeconds": 0.533,
+        "peak": 0.6
+    },
+    "voices/lively/tile-p9": {
+        "durationSeconds": 0.593,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s1": {
+        "durationSeconds": 0.565,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s2": {
+        "durationSeconds": 0.577,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s3": {
+        "durationSeconds": 0.666,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s4": {
+        "durationSeconds": 0.696,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s5": {
+        "durationSeconds": 0.638,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s6": {
+        "durationSeconds": 0.614,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s7": {
+        "durationSeconds": 0.658,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s8": {
+        "durationSeconds": 0.616,
+        "peak": 0.6
+    },
+    "voices/lively/tile-s9": {
+        "durationSeconds": 0.614,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z1": {
+        "durationSeconds": 0.49,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z2": {
+        "durationSeconds": 0.555,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z3": {
+        "durationSeconds": 0.605,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z4": {
+        "durationSeconds": 0.484,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z5": {
+        "durationSeconds": 0.484,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z6": {
+        "durationSeconds": 0.543,
+        "peak": 0.6
+    },
+    "voices/lively/tile-z7": {
+        "durationSeconds": 0.48,
+        "peak": 0.6
+    },
+    "voices/bright/peng": {
+        "durationSeconds": 0.446,
+        "peak": 0.6
+    },
+    "voices/bright/kong": {
+        "durationSeconds": 0.499,
+        "peak": 0.6
+    },
+    "voices/bright/hu": {
+        "durationSeconds": 0.52,
+        "peak": 0.6
+    },
+    "voices/bright/selfdraw": {
+        "durationSeconds": 0.603,
+        "peak": 0.6
+    },
+    "voices/bright/drawround": {
+        "durationSeconds": 0.695,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m1": {
+        "durationSeconds": 0.601,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m2": {
+        "durationSeconds": 0.493,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m3": {
+        "durationSeconds": 0.593,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m4": {
+        "durationSeconds": 0.647,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m5": {
+        "durationSeconds": 0.48,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m6": {
+        "durationSeconds": 0.617,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m7": {
+        "durationSeconds": 0.619,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m8": {
+        "durationSeconds": 0.517,
+        "peak": 0.6
+    },
+    "voices/bright/tile-m9": {
+        "durationSeconds": 0.587,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p1": {
+        "durationSeconds": 0.815,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p2": {
+        "durationSeconds": 0.663,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p3": {
+        "durationSeconds": 0.845,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p4": {
+        "durationSeconds": 0.937,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p5": {
+        "durationSeconds": 0.687,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p6": {
+        "durationSeconds": 0.839,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p7": {
+        "durationSeconds": 0.598,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p8": {
+        "durationSeconds": 0.641,
+        "peak": 0.6
+    },
+    "voices/bright/tile-p9": {
+        "durationSeconds": 0.783,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s1": {
+        "durationSeconds": 0.658,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s2": {
+        "durationSeconds": 0.622,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s3": {
+        "durationSeconds": 0.762,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s4": {
+        "durationSeconds": 0.777,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s5": {
+        "durationSeconds": 0.693,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s6": {
+        "durationSeconds": 0.774,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s7": {
+        "durationSeconds": 0.643,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s8": {
+        "durationSeconds": 0.652,
+        "peak": 0.6
+    },
+    "voices/bright/tile-s9": {
+        "durationSeconds": 0.676,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z1": {
+        "durationSeconds": 0.574,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z2": {
+        "durationSeconds": 0.578,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z3": {
+        "durationSeconds": 0.66,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z4": {
+        "durationSeconds": 0.519,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z5": {
+        "durationSeconds": 0.497,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z6": {
+        "durationSeconds": 0.58,
+        "peak": 0.6
+    },
+    "voices/bright/tile-z7": {
+        "durationSeconds": 0.577,
+        "peak": 0.6
+    },
+    "voices/steady/peng": {
+        "durationSeconds": 0.44,
+        "peak": 0.6
+    },
+    "voices/steady/kong": {
+        "durationSeconds": 0.448,
+        "peak": 0.6
+    },
+    "voices/steady/hu": {
+        "durationSeconds": 0.685,
+        "peak": 0.6
+    },
+    "voices/steady/selfdraw": {
+        "durationSeconds": 0.641,
+        "peak": 0.6
+    },
+    "voices/steady/drawround": {
+        "durationSeconds": 0.62,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m1": {
+        "durationSeconds": 0.528,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m2": {
+        "durationSeconds": 0.562,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m3": {
+        "durationSeconds": 0.665,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m4": {
+        "durationSeconds": 0.704,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m5": {
+        "durationSeconds": 0.589,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m6": {
+        "durationSeconds": 0.598,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m7": {
+        "durationSeconds": 0.615,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m8": {
+        "durationSeconds": 0.558,
+        "peak": 0.6
+    },
+    "voices/steady/tile-m9": {
+        "durationSeconds": 0.647,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p1": {
+        "durationSeconds": 0.665,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p2": {
+        "durationSeconds": 0.643,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p3": {
+        "durationSeconds": 0.762,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p4": {
+        "durationSeconds": 0.785,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p5": {
+        "durationSeconds": 0.732,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p6": {
+        "durationSeconds": 0.687,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p7": {
+        "durationSeconds": 0.689,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p8": {
+        "durationSeconds": 0.667,
+        "peak": 0.6
+    },
+    "voices/steady/tile-p9": {
+        "durationSeconds": 0.696,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s1": {
+        "durationSeconds": 0.62,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s2": {
+        "durationSeconds": 0.651,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s3": {
+        "durationSeconds": 0.719,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s4": {
+        "durationSeconds": 0.803,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s5": {
+        "durationSeconds": 0.656,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s6": {
+        "durationSeconds": 0.656,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s7": {
+        "durationSeconds": 0.684,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s8": {
+        "durationSeconds": 0.575,
+        "peak": 0.6
+    },
+    "voices/steady/tile-s9": {
+        "durationSeconds": 0.704,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z1": {
+        "durationSeconds": 0.667,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z2": {
+        "durationSeconds": 0.67,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z3": {
+        "durationSeconds": 0.74,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z4": {
+        "durationSeconds": 0.665,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z5": {
+        "durationSeconds": 0.596,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z6": {
+        "durationSeconds": 0.617,
+        "peak": 0.6
+    },
+    "voices/steady/tile-z7": {
+        "durationSeconds": 0.688,
+        "peak": 0.6
+    }
+}

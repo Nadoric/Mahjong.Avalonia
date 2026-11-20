@@ -1,0 +1,12 @@
+**/bin/
+**/obj/
+.vs/
+.idea/
+artifacts/
+*.user
+
+android-build.local.json
+*.keystore
+android-build.local.props
+
+__pycache__/

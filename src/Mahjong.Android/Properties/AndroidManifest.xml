@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-sdk android:minSdkVersion="24" />
+    <application android:label="可爱多麻将"
+                 android:icon="@mipmap/icon"
+                 android:roundIcon="@mipmap/icon"
+                 android:allowBackup="false"
+                 android:enableOnBackInvokedCallback="true"
+                 android:usesCleartextTraffic="false"
+                 android:supportsRtl="true" />
+</manifest>

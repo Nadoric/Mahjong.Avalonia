@@ -1,0 +1,179 @@
+{
+    "repository": "https://github.com/kobalab/Majiang",
+    "commit": "bc4fc6a14b340daa811a8c2079aaed4ae4cc5ce5",
+    "sourceDirectory": "dist/img",
+    "license": "MIT",
+    "copyright": "Copyright (c) 2017 Satoshi Kobayashi",
+    "files": [
+        {
+            "name": "m1.gif",
+            "blob": "2d67aebb1061f9185cad7a7e2744da0f397e8950",
+            "sha256": "428e696ba25d2f08297a2afb8a2d162dff452ca5630f326e846b49ed9574406c"
+        },
+        {
+            "name": "m2.gif",
+            "blob": "55044172124253833fe9baf7cccf615dd2d93022",
+            "sha256": "416d5732bbd735f3dc894478cdd8249025b87a4615d10f5419281e6f643d6bff"
+        },
+        {
+            "name": "m3.gif",
+            "blob": "fec5d760b380c722d3d361ba3a4cc9ee284f41e0",
+            "sha256": "79fc4074951cad6a5766d2c9cf3af7e00aa67b03c648caf4967bdc7908359c21"
+        },
+        {
+            "name": "m4.gif",
+            "blob": "68912c718ffe114f356704063fd3f0588da83d8f",
+            "sha256": "f2c54be4ee85f65d06aebe56472fa2cc193efde548d0d50e34729eb131b4ee95"
+        },
+        {
+            "name": "m5.gif",
+            "blob": "bb70dc73cd0d46acdb2c9cd7a860b06125f95f7a",
+            "sha256": "952dde62a768943eaf44e0dabf5beaddcfd7d432699941f68eefb7278f0e7cc6"
+        },
+        {
+            "name": "m6.gif",
+            "blob": "d7506dd2c20b7aebac28b30aecc2a549ae77ab6c",
+            "sha256": "5f9f61c2b8f4b1628b13fd1b3bc1ba6f94a5bcb41b1e39342baa4b40270848ec"
+        },
+        {
+            "name": "m7.gif",
+            "blob": "fce4e842a1b019d78aa214bc261d96eabee27737",
+            "sha256": "364bd54720eafa44bbe3a182f3e57fa6072241c0a2e83071fb7da8ed784c0682"
+        },
+        {
+            "name": "m8.gif",
+            "blob": "5b6fb990fc91e827f0c1c52333d8540b322b95af",
+            "sha256": "7096b36453125d7b14c75b29e3853efe5e44037dfecc75d43ff14bd50f0d47ce"
+        },
+        {
+            "name": "m9.gif",
+            "blob": "d9f04b287f55e06a5fbbed6a7e5f9f4e188d0841",
+            "sha256": "519007528053194a51e336dad90681088bbf7311ac4052d9a49f827c8cde6c8e"
+        },
+        {
+            "name": "p1.gif",
+            "blob": "d6113ad5e10306d21f9271a429940de732c22925",
+            "sha256": "f7865e80675c643115163382efbf27af9a8f9b88f58552e382cae137f2aab4ea"
+        },
+        {
+            "name": "p2.gif",
+            "blob": "7f307dfbf962866beabc4b7a4f2b69ebe5b8c880",
+            "sha256": "d0a27256ff475eccadda71034a3a3bf4b31661e7242ab6aac3a72fcb599f3ba4"
+        },
+        {
+            "name": "p3.gif",
+            "blob": "a2013ae9c3833cf1f24015d009e426086525d667",
+            "sha256": "36faf03add397b494a13651ec380ab0af9da90addc4d4b3b8fc8ff7e191f03f0"
+        },
+        {
+            "name": "p4.gif",
+            "blob": "6f825fa38bd5a406f076ecf41089c7dfa27e0137",
+            "sha256": "e06e466fb9f523f8ab5178e7e3869d7200dadb3ad9667231e8d9fce755b85849"
+        },
+        {
+            "name": "p5.gif",
+            "blob": "dc8a77c18a6cf3f6297026c37f80d005ab28f3c6",
+            "sha256": "ae7801ee3911f9d1eb78cc951838411625e0d6d51d1ce025c511247371628cb2"
+        },
+        {
+            "name": "p6.gif",
+            "blob": "4844f79ff88a1bf92f4e401fd2574ca61ba3730a",
+            "sha256": "9a135678265a11587e8af4f7a50db4ea61f6a2e61e840764265dc1105ac6a864"
+        },
+        {
+            "name": "p7.gif",
+            "blob": "223a4dd03a1b1c8905dfcb2a78767d5bfb46e721",
+            "sha256": "4f18f98f9f4438a2b049ead3289c07e619a19bbd2fe14d7737686e95682e43d3"
+        },
+        {
+            "name": "p8.gif",
+            "blob": "3ccac7245fbb385210536f33c31a6d135715ce5f",
+            "sha256": "cd8dfd7518b01c61e60e7f99658554bbeaecc68a3442dfff4df3961595dc21a4"
+        },
+        {
+            "name": "p9.gif",
+            "blob": "3baad61c7f473f34c27b276c569a7e817d011a3d",
+            "sha256": "f073bc45cafae34e79ad7ab0e69be0a52606237c6a41c36cbe195ea4c7e36977"
+        },
+        {
+            "name": "s1.gif",
+            "blob": "4404f70c6ac683e5c92cbdd2d7f8684778897c41",
+            "sha256": "02bca4f1c6b04f4f85f80f62e517acc169a6bf66e39412aae465f1c07f8be532"
+        },
+        {
+            "name": "s2.gif",
+            "blob": "8cc92d002aee25027b227a32de6c7a8d7b358692",
+            "sha256": "997ee5acfd23a730df751153867f63a99f868a2a8527d3e8a7ccd87a0ccbdb4a"
+        },
+        {
+            "name": "s3.gif",
+            "blob": "f71646c2d2a9ab9f9ff703e6cb0f1434457de9f9",
+            "sha256": "2a67f8818ba582c092dcc4320928b234bbfd5559111e050226564baba2aa9371"
+        },
+        {
+            "name": "s4.gif",
+            "blob": "664d7309a15b20216a99056a774cc719b1420fe9",
+            "sha256": "17bdaab015d7d4b1a949eb6c8f0feee508e7dce92de6c99019e055b98a828018"
+        },
+        {
+            "name": "s5.gif",
+            "blob": "dbf3628bb3ed101f50269aab84a6e58328c656dd",
+            "sha256": "48e972ba5ca2ba104a4482ad17622b980b9b089de89a855934883e2d8327b356"
+        },
+        {
+            "name": "s6.gif",
+            "blob": "1430e2907b3c02206c6e2a80632dfb56f70f947c",
+            "sha256": "710d25c5053ea816eef7908f43ed02f86a7196d697d8816734cf0fdfaf547657"
+        },
+        {
+            "name": "s7.gif",
+            "blob": "bdae7d734d75811760ecb57bd116fe2e5322c6d2",
+            "sha256": "af782ebb77206b7cbdcb59a3c8e279b55760e4787ff955bd19f79ca3bc2d41ca"
+        },
+        {
+            "name": "s8.gif",
+            "blob": "0bc2e7dc50ddb6a0567d808701c52e7706b25ccc",
+            "sha256": "316f7fa11fc73df7a37bd2601613998bfcece1b6d04499c5315d2c213746af2f"
+        },
+        {
+            "name": "s9.gif",
+            "blob": "1932f3777b892b71c46984b76eb3f27acecd93c8",
+            "sha256": "3b9f77cb20fdc2ab5a97d400e80d0746bc6623adfe5c85054695faa59f22d6eb"
+        },
+        {
+            "name": "z1.gif",
+            "blob": "607c52c5f7c850f946fb314d1f80edfa2bccf0ea",
+            "sha256": "a456b77a5b3ead73cdb579f01a7de8593c3849048d8319559c6a45288815c1e9"
+        },
+        {
+            "name": "z2.gif",
+            "blob": "25a1013f8a379ad68f8e3c8993a0a99979bf7b7c",
+            "sha256": "746b9b32eecd0a99eafeea0080c9640aac580270001cf2787022487a77da8e95"
+        },
+        {
+            "name": "z3.gif",
+            "blob": "f2e2133a3a3f10379a4816b667199d0d4c357299",
+            "sha256": "682aef6c5953086adc10e6e8fd70a2632630627a960f5f72d70e7a5a3166177f"
+        },
+        {
+            "name": "z4.gif",
+            "blob": "ef54321a7a2002fd148519d8ba6f0b566419d851",
+            "sha256": "4f3ca07911fc166bb635897e22a52aa95f3f76cb89a73080e7ae9aa837b988d9"
+        },
+        {
+            "name": "z5.gif",
+            "blob": "6fc81eb1d81dc02682282c5f113a3e3d79bb4b86",
+            "sha256": "c6272de02c99eea2ae31cbf0f6e9e8e8b5f0781c6ea86ac5440d897bef9f1677"
+        },
+        {
+            "name": "z6.gif",
+            "blob": "9b35c88930cf431618fa4fc5173b95cf1027d7d1",
+            "sha256": "b9dd659bf61d4f11f7e8ee3c11924d49ca0f6557342c391d930280d137d60706"
+        },
+        {
+            "name": "z7.gif",
+            "blob": "b54b64e3d31157e28e75d219dbd155a0e8e38575",
+            "sha256": "1ebef8a4fcd47988605da2eab22ed89bf1b27c8fb9f50a01f35f1cf383d8b29b"
+        }
+    ]
+}

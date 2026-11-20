@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <OutputType>WinExe</OutputType>
+        <AssemblyName>Qinghe.Mahjong</AssemblyName>
+        <Product>可爱多麻将</Product>
+        <Title>可爱多麻将</Title>
+        <ApplicationManifest>app.manifest</ApplicationManifest>
+        <ApplicationIcon>../Mahjong.App/Assets/app.ico</ApplicationIcon>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="../Mahjong.App/Mahjong.App.csproj" />
+        <PackageReference Include="Avalonia.Desktop" Version="$(AvaloniaVersion)" />
+        <PackageReference Include="Tmds.DBus.Protocol" Version="0.21.3" />
+    </ItemGroup>
+</Project>

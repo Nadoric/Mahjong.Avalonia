@@ -1,0 +1,204 @@
+{
+  "engine": "Microsoft Edge TTS (public neural, no API key)",
+  "voice": "zh-CN-XiaoxiaoNeural",
+  "rate": "-6%",
+  "pitch": "+4Hz",
+  "note": "Synthesized female Chinese speech packaged for offline play. Not a human performance.",
+  "clips": {
+    "peng": {
+      "text": "碰",
+      "durationSeconds": 0.468,
+      "peak": 0.58
+    },
+    "kong": {
+      "text": "杠",
+      "durationSeconds": 0.433,
+      "peak": 0.58
+    },
+    "hu": {
+      "text": "胡了",
+      "durationSeconds": 0.647,
+      "peak": 0.58
+    },
+    "selfdraw": {
+      "text": "自摸",
+      "durationSeconds": 0.646,
+      "peak": 0.58
+    },
+    "drawround": {
+      "text": "流局",
+      "durationSeconds": 0.72,
+      "peak": 0.58
+    },
+    "tile-m1": {
+      "text": "一万",
+      "durationSeconds": 0.63,
+      "peak": 0.58
+    },
+    "tile-m2": {
+      "text": "二万",
+      "durationSeconds": 0.655,
+      "peak": 0.58
+    },
+    "tile-m3": {
+      "text": "三万",
+      "durationSeconds": 0.695,
+      "peak": 0.58
+    },
+    "tile-m4": {
+      "text": "四万",
+      "durationSeconds": 0.712,
+      "peak": 0.58
+    },
+    "tile-m5": {
+      "text": "五万",
+      "durationSeconds": 0.597,
+      "peak": 0.58
+    },
+    "tile-m6": {
+      "text": "六万",
+      "durationSeconds": 0.657,
+      "peak": 0.58
+    },
+    "tile-m7": {
+      "text": "七万",
+      "durationSeconds": 0.691,
+      "peak": 0.58
+    },
+    "tile-m8": {
+      "text": "八万",
+      "durationSeconds": 0.628,
+      "peak": 0.58
+    },
+    "tile-m9": {
+      "text": "九万",
+      "durationSeconds": 0.638,
+      "peak": 0.58
+    },
+    "tile-p1": {
+      "text": "一筒",
+      "durationSeconds": 0.691,
+      "peak": 0.58
+    },
+    "tile-p2": {
+      "text": "二筒",
+      "durationSeconds": 0.7,
+      "peak": 0.58
+    },
+    "tile-p3": {
+      "text": "三筒",
+      "durationSeconds": 0.764,
+      "peak": 0.58
+    },
+    "tile-p4": {
+      "text": "四筒",
+      "durationSeconds": 0.737,
+      "peak": 0.58
+    },
+    "tile-p5": {
+      "text": "五筒",
+      "durationSeconds": 0.691,
+      "peak": 0.58
+    },
+    "tile-p6": {
+      "text": "六筒",
+      "durationSeconds": 0.703,
+      "peak": 0.58
+    },
+    "tile-p7": {
+      "text": "七筒",
+      "durationSeconds": 0.712,
+      "peak": 0.58
+    },
+    "tile-p8": {
+      "text": "八筒",
+      "durationSeconds": 0.708,
+      "peak": 0.58
+    },
+    "tile-p9": {
+      "text": "九筒",
+      "durationSeconds": 0.734,
+      "peak": 0.58
+    },
+    "tile-s1": {
+      "text": "一条",
+      "durationSeconds": 0.691,
+      "peak": 0.58
+    },
+    "tile-s2": {
+      "text": "二条",
+      "durationSeconds": 0.687,
+      "peak": 0.58
+    },
+    "tile-s3": {
+      "text": "三条",
+      "durationSeconds": 0.768,
+      "peak": 0.58
+    },
+    "tile-s4": {
+      "text": "四条",
+      "durationSeconds": 0.768,
+      "peak": 0.58
+    },
+    "tile-s5": {
+      "text": "五条",
+      "durationSeconds": 0.662,
+      "peak": 0.58
+    },
+    "tile-s6": {
+      "text": "六条",
+      "durationSeconds": 0.721,
+      "peak": 0.58
+    },
+    "tile-s7": {
+      "text": "七条",
+      "durationSeconds": 0.716,
+      "peak": 0.58
+    },
+    "tile-s8": {
+      "text": "八条",
+      "durationSeconds": 0.686,
+      "peak": 0.58
+    },
+    "tile-s9": {
+      "text": "九条",
+      "durationSeconds": 0.682,
+      "peak": 0.58
+    },
+    "tile-z1": {
+      "text": "东风",
+      "durationSeconds": 0.633,
+      "peak": 0.58
+    },
+    "tile-z2": {
+      "text": "南风",
+      "durationSeconds": 0.664,
+      "peak": 0.58
+    },
+    "tile-z3": {
+      "text": "西风",
+      "durationSeconds": 0.72,
+      "peak": 0.58
+    },
+    "tile-z4": {
+      "text": "北风",
+      "durationSeconds": 0.672,
+      "peak": 0.58
+    },
+    "tile-z5": {
+      "text": "白板",
+      "durationSeconds": 0.639,
+      "peak": 0.58
+    },
+    "tile-z6": {
+      "text": "发财",
+      "durationSeconds": 0.678,
+      "peak": 0.58
+    },
+    "tile-z7": {
+      "text": "红中",
+      "durationSeconds": 0.666,
+      "peak": 0.58
+    }
+  }
+}

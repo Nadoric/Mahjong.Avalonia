@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <AssemblyName>Mahjong.App</AssemblyName>
+        <AvaloniaUseCompiledBindingsByDefault>true</AvaloniaUseCompiledBindingsByDefault>
+        <AvaloniaEnableTelemetry>false</AvaloniaEnableTelemetry>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="../Mahjong.Core/Mahjong.Core.csproj" />
+        <PackageReference Include="Avalonia" Version="$(AvaloniaVersion)" />
+        <PackageReference Include="Avalonia.Themes.Fluent" Version="$(AvaloniaVersion)" />
+        <AvaloniaResource Include="Assets/**" />
+        <Content Include="Assets/Tiles/Majiang/LICENSE.txt"
+                 CopyToOutputDirectory="PreserveNewest"
+                 CopyToPublishDirectory="PreserveNewest"
+                 TargetPath="ThirdParty/Majiang.LICENSE.txt" />
+        <Content Include="Assets/Fonts/LICENSE.txt"
+                 CopyToOutputDirectory="PreserveNewest"
+                 CopyToPublishDirectory="PreserveNewest"
+                 TargetPath="ThirdParty/KeaiduoSans.LICENSE.txt" />
+        <Content Include="../../THIRD_PARTY_NOTICES.md"
+                 Link="THIRD_PARTY_NOTICES.md"
+                 CopyToOutputDirectory="PreserveNewest"
+                 CopyToPublishDirectory="PreserveNewest" />
+    </ItemGroup>
+</Project>

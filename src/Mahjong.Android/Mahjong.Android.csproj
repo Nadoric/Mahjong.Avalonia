@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+    <PropertyGroup>
+        <TargetFramework>net11.0-android37.0</TargetFramework>
+        <OutputType>Exe</OutputType>
+        <SupportedOSPlatformVersion>24</SupportedOSPlatformVersion>
+        <ApplicationId>com.keaiduo.mahjong</ApplicationId>
+        <ApplicationTitle>可爱多麻将</ApplicationTitle>
+        <ApplicationVersion>11</ApplicationVersion>
+        <ApplicationDisplayVersion>1.2.10</ApplicationDisplayVersion>
+        <AndroidPackageFormats>apk</AndroidPackageFormats>
+        <EmbedAssembliesIntoApk>true</EmbedAssembliesIntoApk>
+        <PublishReadyToRun>false</PublishReadyToRun>
+        <PublishTrimmed>false</PublishTrimmed>
+        <RuntimeIdentifier Condition="'$(RuntimeIdentifier)' == ''">android-arm64</RuntimeIdentifier>
+    </PropertyGroup>
+    <ItemGroup>
+        <ProjectReference Include="../Mahjong.App/Mahjong.App.csproj" />
+        <PackageReference Include="Avalonia.Android" Version="$(AvaloniaVersion)" />
+        <PackageReference Include="SkiaSharp" Version="3.119.4" />
+        <PackageReference Include="SkiaSharp.HarfBuzz" Version="3.119.4" />
+        <PackageReference Include="SkiaSharp.NativeAssets.Android" Version="3.119.4" />
+    </ItemGroup>
+</Project>

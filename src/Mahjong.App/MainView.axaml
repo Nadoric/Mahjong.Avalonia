@@ -1,0 +1,169 @@
+<UserControl xmlns="https://github.com/avaloniaui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+             xmlns:controls="using:Mahjong.App.Controls"
+             xmlns:local="using:Mahjong.App"
+             x:Class="Mahjong.App.MainView"
+             Background="#F4F3ED">
+    <Grid>
+    <Grid x:Name="RootLayout" RowDefinitions="Auto,*" Margin="22,14">
+        <Grid x:Name="HeaderGrid" ColumnDefinitions="Auto,*,Auto" Margin="4,0,4,20">
+            <Border x:Name="BrandIcon" Background="#265C49" CornerRadius="11" Width="42" Height="42">
+                <TextBlock x:Name="BrandGlyph" Text="發" FontSize="26" Foreground="#F5EDD5"
+                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+            </Border>
+            <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center" Spacing="2">
+                <TextBlock x:Name="BrandName" Text="可爱多麻将" FontSize="23" Classes="emphasis" Foreground="#233F35" />
+            </StackPanel>
+            <StackPanel Grid.Column="2" Orientation="Horizontal" Spacing="7" VerticalAlignment="Center">
+                <Button x:Name="JournalToggleButton" Content="收起侧栏" Click="OnJournalToggle" />
+                <Button x:Name="FullscreenButton" Content="全屏" Click="OnToggleFullscreen" ToolTip.Tip="F11" />
+                <Button x:Name="RulesButton" Content="玩法说明" Click="OnRules" />
+                <Button x:Name="SettingsButton" Content="设置" Click="OnSettings" />
+            </StackPanel>
+        </Grid>
+
+        <Grid x:Name="GameColumns" Grid.Row="1" ColumnDefinitions="*,248" ColumnSpacing="14">
+            <Grid x:Name="BoardLayout" RowDefinitions="Auto,*,Auto">
+                <Grid x:Name="RoundInfo" ColumnDefinitions="*,Auto" Margin="0,0,0,8">
+                    <StackPanel Orientation="Horizontal" Spacing="10">
+                        <TextBlock x:Name="RoundText" Text="东风圈 · 第 1 局"
+                                   FontSize="14" Classes="emphasis" Foreground="#2F4A3A" />
+                    </StackPanel>
+                    <TextBlock x:Name="RulesCaption" Grid.Column="1" Text="四人单机 · 136 张"
+                               FontSize="11" Foreground="#7A887B" VerticalAlignment="Center" />
+                </Grid>
+                <Border Grid.Row="1" Background="#173E34" CornerRadius="18">
+                    <Grid>
+                        <controls:MahjongTable x:Name="Table" />
+                        <Border x:Name="StartPanel" Width="410" Padding="30"
+                                CornerRadius="20" Background="#FBF8EF"
+                                BorderBrush="#D9C8A3" BorderThickness="1"
+                                HorizontalAlignment="Center" VerticalAlignment="Center">
+                            <Grid x:Name="WelcomeLayout" RowDefinitions="Auto,Auto,Auto,Auto" RowSpacing="12">
+                                <TextBlock x:Name="WelcomeTitle" Text="可爱多麻将" FontSize="28" Classes="emphasis"
+                                           Foreground="#294D3A" HorizontalAlignment="Center" />
+                                <controls:MahjongTilePreview x:Name="WelcomePreview" Grid.Row="1" Width="240" Height="120" Margin="0,8,0,0" />
+                                <Button x:Name="StartButton" Grid.Row="2" Content="开始游戏" Click="OnStart"
+                                        Classes="primary" Height="46" FontSize="16"
+                                        HorizontalAlignment="Stretch" />
+                                <TextBlock x:Name="WelcomeFootnote" Grid.Row="3" Text="四人单机 · 136 张 · 无需联网"
+                                           FontSize="11" Foreground="#93977F"
+                                           HorizontalAlignment="Center" />
+                            </Grid>
+                        </Border>
+                    </Grid>
+                </Border>
+                <Grid x:Name="ActionBar" Grid.Row="2" ColumnDefinitions="*,Auto" Margin="4,14,4,0">
+                    <Border x:Name="ActionSurface" Grid.ColumnSpan="2" Background="#FCFBF6"
+                            BorderBrush="#DFE4D9" BorderThickness="1" CornerRadius="12" IsHitTestVisible="False" />
+                    <Grid x:Name="StatusPanel" ColumnDefinitions="Auto,*" ColumnSpacing="10"
+                          Margin="14,5,12,5" VerticalAlignment="Center">
+                        <Ellipse x:Name="TurnIndicator" Width="8" Height="8" Fill="#728D7D" VerticalAlignment="Center" />
+                        <StackPanel Grid.Column="1" Spacing="2">
+                        <TextBlock TextTrimming="CharacterEllipsis" x:Name="StatusText" Text="轮到你出牌"
+                                   FontSize="16" Classes="emphasis" Foreground="#2E4A39" />
+                        <TextBlock TextTrimming="CharacterEllipsis" x:Name="InstructionText" Text="选一张手牌，开始这局小闲。"
+                                   FontSize="11" Foreground="#81907D" />
+                        </StackPanel>
+                    </Grid>
+                    <Border x:Name="MobileActionSurface" Grid.Column="1" IsVisible="False"
+                            Background="#AE133329" CornerRadius="12" Margin="-4,0"
+                            IsHitTestVisible="False" />
+                    <StackPanel x:Name="ActionButtons" Grid.Column="1" Orientation="Horizontal" Spacing="8"
+                                Margin="0,0,10,0" VerticalAlignment="Center">
+                        <Button x:Name="PengButton" Classes="action" Click="OnPeng" IsVisible="False"
+                                AutomationProperties.Name="碰">
+                            <TextBlock FontFamily="{x:Static local:GameFonts.Regular}" FontWeight="Normal" Text="碰" />
+                        </Button>
+                        <Button x:Name="KongButton" Classes="action" Click="OnKong" IsVisible="False"
+                                AutomationProperties.Name="杠">
+                            <TextBlock FontFamily="{x:Static local:GameFonts.Regular}" FontWeight="Normal" Text="杠" />
+                        </Button>
+                        <Button x:Name="HuButton" Classes="action win" Click="OnHu" IsVisible="False"
+                                AutomationProperties.Name="胡">
+                            <TextBlock FontFamily="{x:Static local:GameFonts.Regular}" FontWeight="Normal" Text="胡" />
+                        </Button>
+                        <Button x:Name="PassButton" Click="OnPass" IsVisible="False"
+                                AutomationProperties.Name="过">
+                            <TextBlock FontFamily="{x:Static local:GameFonts.Regular}" FontWeight="Normal" Text="过" />
+                        </Button>
+                        <Button x:Name="HintButton" Content="提示" Click="OnHint" />
+                        <Button x:Name="DiscardButton" Content="出牌  ↵" Classes="primary" MinWidth="100"
+                                Click="OnDiscard" />
+                        <Button x:Name="NextButton" Content="下一局 →" Classes="primary"
+                                Click="OnNext" IsVisible="False" />
+                    </StackPanel>
+                </Grid>
+            </Grid>
+
+            <Border x:Name="JournalPanel" Grid.Column="1" Background="#FFFFFF" CornerRadius="14" BorderBrush="#E4E6DC"
+                    BorderThickness="1" Padding="16">
+                <Grid RowDefinitions="Auto,Auto,Auto,Auto,*,Auto">
+                    <Grid ColumnDefinitions="*,Auto" ColumnSpacing="8">
+                        <TextBlock Text="牌友与积分" Classes="section" VerticalAlignment="Center" />
+                        <Button x:Name="EditScoresButton" Grid.Column="1" Content="修改积分"
+                                FontSize="11" Padding="8,5" Click="OnEditScores" />
+                    </Grid>
+                    <StackPanel Grid.Row="1" Spacing="8" Margin="0,14,0,0">
+                        <Grid ColumnDefinitions="32,*,Auto" ColumnSpacing="8">
+                            <controls:PlayerAvatar x:Name="Avatar0" Width="32" Height="32" />
+                            <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="东 · 你" Foreground="#325442" Classes="emphasis" FontSize="13" />
+                            <TextBlock x:Name="Score0" Grid.Column="2" VerticalAlignment="Center" Text="1,000" FontSize="13" Foreground="#325442" />
+                        </Grid>
+                        <Grid ColumnDefinitions="32,*,Auto" ColumnSpacing="8">
+                            <controls:PlayerAvatar x:Name="Avatar1" Width="32" Height="32" />
+                            <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="南 · 听竹" Foreground="#74816F" FontSize="13" />
+                            <TextBlock x:Name="Score1" Grid.Column="2" VerticalAlignment="Center" Text="1,000" FontSize="13" Foreground="#74816F" />
+                        </Grid>
+                        <Grid ColumnDefinitions="32,*,Auto" ColumnSpacing="8">
+                            <controls:PlayerAvatar x:Name="Avatar2" Width="32" Height="32" />
+                            <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="西 · 观云" Foreground="#74816F" FontSize="13" />
+                            <TextBlock x:Name="Score2" Grid.Column="2" VerticalAlignment="Center" Text="1,000" FontSize="13" Foreground="#74816F" />
+                        </Grid>
+                        <Grid ColumnDefinitions="32,*,Auto" ColumnSpacing="8">
+                            <controls:PlayerAvatar x:Name="Avatar3" Width="32" Height="32" />
+                            <TextBlock Grid.Column="1" VerticalAlignment="Center" Text="北 · 望月" Foreground="#74816F" FontSize="13" />
+                            <TextBlock x:Name="Score3" Grid.Column="2" VerticalAlignment="Center" Text="1,000" FontSize="13" Foreground="#74816F" />
+                        </Grid>
+                    </StackPanel>
+                    <Border Grid.Row="2" Background="#F3F5EE" CornerRadius="9" Padding="12" Margin="0,14,0,0">
+                        <StackPanel Spacing="8">
+                            <TextBlock Text="牌局提示" FontSize="12" Classes="emphasis" Foreground="#486142" />
+                            <TextBlock x:Name="HintText" Text="顺子、刻子与一对将，组成你的好牌。"
+                                       TextWrapping="Wrap" FontSize="12" Foreground="#7D8973" LineHeight="21" />
+                        </StackPanel>
+                    </Border>
+                    <Grid Grid.Row="3" ColumnDefinitions="*,Auto" Margin="0,14,0,8">
+                        <TextBlock Text="对局动态" FontSize="12" Classes="emphasis" Foreground="#45603E" />
+                        <TextBlock x:Name="MoveText" Grid.Column="1" Text="0 次出牌" FontSize="10" Foreground="#95A08E" />
+                    </Grid>
+                    <ScrollViewer x:Name="HistoryScroll" Grid.Row="4" VerticalScrollBarVisibility="Auto">
+                        <StackPanel x:Name="HistoryPanel" Spacing="10" />
+                    </ScrollViewer>
+                    <Grid Grid.Row="5" ColumnDefinitions="*,*" ColumnSpacing="8" Margin="0,12,0,0">
+                        <Button x:Name="AutoButton" Content="开启托管" Click="OnAuto"
+                                HorizontalAlignment="Stretch" />
+                        <Button x:Name="RestartButton" Grid.Column="1" Content="重新开局" Click="OnRestart"
+                                HorizontalAlignment="Stretch" />
+                    </Grid>
+                </Grid>
+            </Border>
+        </Grid>
+
+    </Grid>
+        <Button x:Name="MobileMenuButton" Content="☰" Click="OnMobileMenu" AutomationProperties.Name="牌桌菜单"
+                IsVisible="False" HorizontalAlignment="Right" VerticalAlignment="Top"
+                Margin="8" Width="42" Height="36" Padding="6" FontSize="20"
+                Background="#D8183C31" Foreground="#F3EEDB" BorderBrush="#8B9A76" BorderThickness="1" />
+        <Border x:Name="DialogLayer" Background="#880C241C" IsVisible="False">
+            <Border x:Name="DialogCard" Margin="12" Background="#FAFAF4" CornerRadius="14"
+                    HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Grid RowDefinitions="Auto,*">
+                    <TextBlock x:Name="DialogTitle" FontSize="17" Classes="emphasis"
+                               Foreground="#294C39" Margin="22,16,22,0" />
+                    <ContentControl x:Name="DialogContent" Grid.Row="1" />
+                </Grid>
+            </Border>
+        </Border>
+    </Grid>
+</UserControl>

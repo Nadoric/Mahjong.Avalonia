@@ -1,0 +1,6 @@
+Audio sources (bundled for offline play):
+
+- Tile callouts and 碰/杠/胡了/自摸/流局: Microsoft Edge public neural TTS, voice zh-CN-XiaoxiaoNeural, generated 2026-11-18 (Asia/Shanghai). Synthesized speech, not a human performance. No API key and no paid account were used.
+- click / draw / discard / shuffle: original lightweight synthesized effects from tools/generate_audio.py (not speech).
+
+See artifacts/audio-source/SOURCE.json for phrase text, rate and pitch.

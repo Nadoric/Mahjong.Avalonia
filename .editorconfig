@@ -1,0 +1,18 @@
+root = true
+
+[*]
+charset = utf-8
+indent_style = space
+indent_size = 4
+insert_final_newline = true
+trim_trailing_whitespace = true
+
+[*.cs]
+csharp_new_line_before_open_brace = all
+csharp_style_namespace_declarations = block_scoped:warning
+csharp_style_allow_embedded_statements_on_same_line_experimental = false
+csharp_style_allow_non_embedded_statements_on_same_line_experimental = false
+csharp_style_allow_compact_blocks_experimental = false
+
+[*.{axaml,csproj,props}]
+indent_size = 4
