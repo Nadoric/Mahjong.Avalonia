@@ -7,9 +7,9 @@
     <Grid>
     <Grid x:Name="RootLayout" RowDefinitions="Auto,*" Margin="22,14">
         <Grid x:Name="HeaderGrid" ColumnDefinitions="Auto,*,Auto" Margin="4,0,4,20">
-            <Border x:Name="BrandIcon" Background="#265C49" CornerRadius="11" Width="42" Height="42">
-                <TextBlock x:Name="BrandGlyph" Text="發" FontSize="26" Foreground="#F5EDD5"
-                           HorizontalAlignment="Center" VerticalAlignment="Center" />
+            <Border x:Name="BrandIcon" Width="42" Height="42" CornerRadius="12"
+                    Background="#265C49" BorderBrush="#D1B978" BorderThickness="1">
+                <controls:BrandMark Margin="3" />
             </Border>
             <StackPanel Grid.Column="1" Margin="14,0,0,0" VerticalAlignment="Center" Spacing="2">
                 <TextBlock x:Name="BrandName" Text="可爱多麻将" FontSize="23" Classes="emphasis" Foreground="#233F35" />

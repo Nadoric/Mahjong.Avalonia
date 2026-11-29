@@ -99,6 +99,11 @@ namespace Mahjong.App.Controls
 
             DrawCenter(context);
             DrawHumanHand(context, publicTile);
+
+            DrawCompactScore(context, 2, new Rect(443, 11, 114, 46));
+            DrawCompactScore(context, 3, new Rect(15, 73, 130, 46));
+            DrawCompactScore(context, 1, new Rect(855, 73, 130, 46), portraitOnRight: true);
+            DrawCompactScore(context, 0, new Rect(15, 390, 142, 44), portraitOnRight: true);
         }
 
         private void DrawCompactOpponent(DrawingContext context, Player player, Size publicTile)
@@ -417,15 +422,28 @@ namespace Mahjong.App.Controls
             DrawWindBadge(context, player.Wind, new Point(badgeX, portrait.Bottom - 7), 8, active);
 
             var dealer = Game.Dealer == seat ? " · 庄" : "";
-            var hasScore = seat is 1 or 3;
             TilePainter.Text(context, player.Name + dealer, labelX,
-                bounds.Y + (hasScore ? 5 : 13), 13, "#E8EBDC", true);
+                bounds.Y + 5, 13, "#E8EBDC", true);
+        }
 
-            if (hasScore)
-            {
-                TilePainter.Text(context, player.Score.ToString(), labelX,
-                    bounds.Y + 24, 11, "#B7C9B6", true);
-            }
+        private void DrawCompactScore(
+            DrawingContext context,
+            int seat,
+            Rect bounds,
+            bool portraitOnRight = false)
+        {
+            var player = Game!.Players[seat];
+            const double avatarSize = 40;
+            const double padding = 6;
+            var portraitX = portraitOnRight
+                ? bounds.Right - padding - avatarSize
+                : bounds.Left + padding;
+            var labelX = portraitOnRight
+                ? (bounds.Left + portraitX) / 2
+                : (portraitX + avatarSize + bounds.Right) / 2;
+
+            TilePainter.Text(context, player.Score.ToString("N0"), labelX,
+                bounds.Y + 24, 11, "#B7C9B6", true);
         }
 
         private void DrawSeat(DrawingContext context, int seat, double x, double y)
@@ -436,11 +454,18 @@ namespace Mahjong.App.Controls
                 Avatars.AvatarIds[seat], active);
             DrawWindBadge(context, player.Wind, new Point(x + 21, y + 35), 10, active);
             var dealer = Game.Dealer == seat ? " · 庄" : "";
-            TilePainter.Text(context, player.Name + dealer, x, y + 48, 13, "#E8EBDC", true);
-
-            if (seat is 1 or 3)
+            if (seat == 2)
             {
-                TilePainter.Text(context, player.Score.ToString(), x, y + 69, 11, "#A3BDA7", true);
+                TilePainter.Text(context, player.Name + dealer, x - 27, y + 48,
+                    13, "#E8EBDC", true);
+                TilePainter.Text(context, player.Score.ToString("N0"), x + 31, y + 48,
+                    11, "#A3BDA7", true);
+            }
+            else
+            {
+                TilePainter.Text(context, player.Name + dealer, x, y + 48, 13, "#E8EBDC", true);
+                TilePainter.Text(context, player.Score.ToString("N0"), x, y + 69,
+                    11, "#A3BDA7", true);
             }
         }
 

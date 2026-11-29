@@ -175,7 +175,6 @@ namespace Mahjong.App
             BrandIcon.Width = compact ? 32 : 42;
             BrandIcon.Height = compact ? 32 : 42;
             BrandName.FontSize = compact ? 17 : 22;
-            BrandGlyph.FontSize = compact ? 21 : 26;
             JournalPanel.IsVisible = showJournal;
             JournalToggleButton.IsVisible = !fullscreenTable;
             JournalToggleButton.Content = CanPinJournal && showJournal ? "收起侧栏"

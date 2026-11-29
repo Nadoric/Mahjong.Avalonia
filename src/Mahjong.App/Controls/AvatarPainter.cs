@@ -30,8 +30,8 @@ namespace Mahjong.App.Controls
             using var transform = context.PushTransform(
                 Matrix.CreateScale(scale, scale) * Matrix.CreateTranslation(x, y));
 
-            context.DrawEllipse(TilePainter.Brush("#3011241C"), null, new Point(32, 34), 31, 31);
-            context.DrawEllipse(TilePainter.Brush(active ? "#F3D893" : "#F6EEDB"), null,
+            context.DrawEllipse(TilePainter.Brush("#2811241C"), null, new Point(32, 34), 31.5, 31.5);
+            context.DrawEllipse(TilePainter.Brush(active ? "#F4DFA1" : "#FBF7E8"), null,
                 new Point(32, 32), 31.5, 31.5);
 
             using (context.PushGeometryClip(new EllipseGeometry(new Rect(3, 3, 58, 58))))
@@ -74,8 +74,11 @@ namespace Mahjong.App.Controls
             }
 
             context.DrawEllipse(null,
-                new Pen(TilePainter.Brush(active ? "#E4BB65" : "#A4B5A0"), active ? 2.4 : 1.0),
+                new Pen(TilePainter.Brush(active ? "#E9C96F" : "#B1BEA8"), active ? 2.4 : 1.0),
                 new Point(32, 32), 31, 31);
+            context.DrawEllipse(null,
+                new Pen(TilePainter.Brush("#55FFFFFF"), 0.8),
+                new Point(32, 31.5), 28.2, 28.2);
         }
 
         private static void Cat(DrawingContext context)
