@@ -140,3 +140,9 @@ dotnet run --project tests/Mahjong.LayoutChecks -c Release -- --audio-smoke
 
 代码采用四空格缩进、Allman 大括号和块级 namespace，
 namespace 内再缩进一级，并保留关键规则的中文注释。
+
+## 开源许可证
+
+本项目的原创程序代码采用 [GNU 通用公共许可证第 3 版](LICENSE)，仅适用第 3 版，SPDX 标识为 `GPL-3.0-only`。
+
+第三方牌面图像和字体继续适用各自的许可证，见 [第三方声明](THIRD_PARTY_NOTICES.md)。
